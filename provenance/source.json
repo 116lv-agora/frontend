@@ -1,0 +1,9 @@
+{
+  "repository": "sparta-spring4/Commerce-live-chat-system-Agora",
+  "branch": "dev",
+  "commit": "bf662e2888c625fd27f751ad932022dbb6dc0e2d",
+  "component": "frontend",
+  "date": "2026-08-31",
+  "history": "Selected-path history; commit hashes rewritten by git-filter-repo 2.47.0",
+  "excluded": "Runtime dotenv and private-key container files; upstream deployment workflows and agent tooling are not activated"
+}
